@@ -12,6 +12,9 @@ Note: You need to have Java installed.
 * Copy `Certificate fingerprint: SHA1: <YOUR SHA-1>`
 
 ### Windows
-TODO
+* Navigate to the android folder situated inside the project folder. For example: `cd C:\Users\Root\Documents\Development\projects\dibbs\android`
+* Run `.\gradlew.bat signinReport`
+* Copy the `SHA1: <YOUR SHA1>` under `debugUnitTest`
+
 
 Detailed instructions can be found [here](https://developers.google.com/android/guides/client-auth).
