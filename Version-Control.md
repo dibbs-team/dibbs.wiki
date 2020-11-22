@@ -1,9 +1,9 @@
 # Commit standard
-We follow the [Conventional Commit](https://www.conventionalcommits.org/en/v1.0.0/) standard.
+We follow a modified version of the [Conventional Commit](https://www.conventionalcommits.org/en/v1.0.0/) standard.
 
 We always write our descriptions like instructions in lowercase. For example `feat: add authentication`
 
-Example of tags:
+Allowed tags:
 * feat
 * fix
 * test
