@@ -15,8 +15,22 @@ Note: You need to have Java installed.
 * Run `.\gradlew.bat signinReport`
 * Copy the `SHA1: <YOUR SHA1>` under `debugUnitTest`
 
-
 Detailed instructions can be found [here](https://developers.google.com/android/guides/client-auth).
+
+### Error occurred during initialization of VM Could not reserve enough space for 1572864KB object heap
+* Right click on start-button and open "System"
+* Search for "Advanced system settings" and open it
+* Click the button "Environment Variables ..."
+* In System Variables, click "New..."
+* New Variable Name: _JAVA_OPTIONS
+* New Variable Value: -Xmx512M
+* Click OK
+* Restart Visual Studio, so the variable is picked up
+
+For further reading see [this](https://stackoverflow.com/questions/26143740/getting-gradle-error-could-not-reserve-enough-space-for-object-heap-constantly) Stackoverflow question 
+
+
+
 
 # “iproxy” cannot be opened because the developer cannot be verified. (macOS)
 Run `sudo xattr -d com.apple.quarantine /Users/kallejohansson/development/flutter/bin/cache/artifacts/usbmuxd/iproxy`
