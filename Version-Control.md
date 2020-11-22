@@ -12,6 +12,7 @@ Example of tags:
 * setup
 * docs
 * import
+* revert
 
 # Branches
 We create a new branch for every new pull request.
@@ -26,4 +27,5 @@ Example of directories are:
 * setup
 * documentation
 * import
+* revert
 * temp
