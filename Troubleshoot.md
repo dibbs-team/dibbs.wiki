@@ -29,10 +29,12 @@ Detailed instructions can be found [here](https://developers.google.com/android/
 
 For further reading see [this](https://stackoverflow.com/questions/26143740/getting-gradle-error-could-not-reserve-enough-space-for-object-heap-constantly) Stackoverflow question 
 
-
-
-
 # “iproxy” cannot be opened because the developer cannot be verified. (macOS)
 Run `sudo xattr -d com.apple.quarantine /Users/kallejohansson/development/flutter/bin/cache/artifacts/usbmuxd/iproxy`
 
 Detailed instructions can be found [here](https://medium.com/codespace69/flutter-iproxy-cannot-be-opened-because-the-developer-cannot-be-verified-d1ad3cb9ebd9).
+
+# Running out of disk space on MacOS
+Go to `About This Mac > Storage > Manage > Developer` and delete everything there.
+Run this [script](https://gist.github.com/maciekish/66b6deaa7bc979d0a16c50784e16d697).
+This is safe since everything that is needed will be recreate once you run
