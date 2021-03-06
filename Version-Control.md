@@ -8,7 +8,7 @@ Allowed tags:
 * fix
 * test
 * design
-* ref
+* refactor
 * setup
 * docs
 * import
