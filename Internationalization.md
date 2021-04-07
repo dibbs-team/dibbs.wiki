@@ -1,5 +1,8 @@
 How to add support for English and Swedish.
 
+**NOTE**
+This requires [intl_translation](https://pub.dev/packages/intl_translation) which was removed due to not being updated for Flutter 2. Add that dependency again if possible before running this.
+
 Instructions for adding new messages (Powershell):
 
 * Add the message to `lib/lang/my_localizations.dart`
